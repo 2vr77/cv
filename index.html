@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Raiyan Siddique Ahmed - CV</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+        body { font-family: 'Inter', sans-serif; }
+        .gradient-bg { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); }
+        .skill-tag { transition: all 0.3s ease; }
+        .skill-tag:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(0,0,0,0.15); }
+        .section-card { transition: all 0.3s ease; }
+        .section-card:hover { transform: translateY(-2px); box-shadow: 0 8px 25px rgba(0,0,0,0.1); }
+        .print-btn { transition: all 0.3s ease; }
+        .print-btn:hover { transform: scale(1.05); }
+        @media print {
+            .no-print { display: none !important; }
+            .gradient-bg { background: #4f46e5 !important; }
+            body { font-size: 12px; }
+        }
+    </style>
+</head>
+<body class="bg-gray-50 min-h-screen">
+    <!-- Header Section -->
+    <div class="gradient-bg text-white py-12">
+        <div class="max-w-4xl mx-auto px-6">
+            <div class="text-center">
+                <h1 class="text-4xl md:text-5xl font-bold mb-4">RAIYAN SIDDIQUE AHMED</h1>
+                <div class="flex flex-wrap justify-center items-center gap-6 text-lg">
+                    <div class="flex items-center gap-2">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>Kuala Lumpur, Malaysia</span>
+                    </div>
+                    <div class="flex items-center gap-2">
+                        <i class="fas fa-phone"></i>
+                        <span>+60 11-5645 9637</span>
+                    </div>
+                    <div class="flex items-center gap-2">
+                        <i class="fas fa-envelope"></i>
+                        <span>rayan.stud@gmail.com</span>
+                    </div>
+                </div>
+                <button onclick="window.print()" class="no-print mt-6 bg-white text-purple-600 px-6 py-3 rounded-full font-semibold print-btn hover:bg-gray-100">
+                    <i class="fas fa-download mr-2"></i>Download PDF
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <div class="max-w-4xl mx-auto px-6 py-8">
+        <!-- Professional Summary -->
+        <div class="section-card bg-white rounded-xl shadow-lg p-8 mb-8">
+            <h2 class="text-2xl font-bold text-gray-800 mb-4 border-b-2 border-purple-500 pb-2">
+                <i class="fas fa-user-tie mr-2 text-purple-500"></i>Professional Summary
+            </h2>
+            <p class="text-gray-700 leading-relaxed text-lg">
+                Versatile and driven professional with an MBA and Bachelor's in IT, combining technical expertise with strategic business acumen. Experienced in web development, startup operations, digital marketing, and customer service. Proven ability to build, launch, and grow business operations while delivering technical solutions. Seeking remote opportunities in tech, business operations, or hybrid roles where innovation and adaptability are valued.
+            </p>
+        </div>
+
+        <!-- Core Skills -->
+        <div class="section-card bg-white rounded-xl shadow-lg p-8 mb-8">
+            <h2 class="text-2xl font-bold text-gray-800 mb-6 border-b-2 border-purple-500 pb-2">
+                <i class="fas fa-cogs mr-2 text-purple-500"></i>Core Skills
+            </h2>
+            
+            <div class="grid md:grid-cols-2 gap-6">
+                <div>
+                    <h3 class="font-semibold text-gray-800 mb-3 text-lg">
+                        <i class="fas fa-code mr-2 text-blue-500"></i>Technical
+                    </h3>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="skill-tag bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm font-medium">HTML</span>
+                        <span class="skill-tag bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm font-medium">CSS</span>
+                        <span class="skill-tag bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm font-medium">JavaScript</span>
+                        <span class="skill-tag bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm font-medium">WordPress</span>
+                        <span class="skill-tag bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm font-medium">MySQL</span>
+                        <span class="skill-tag bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm font-medium">GitHub</span>
+                        <span class="skill-tag bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm font-medium">AWS</span>
+                    </div>
+                </div>
+                
+                <div>
+                    <h3 class="font-semibold text-gray-800 mb-3 text-lg">
+                        <i class="fas fa-chart-line mr-2 text-green-500"></i>Business & Strategy
+                    </h3>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="skill-tag bg-green-100 text-green-800 px-3 py-1 rounded-full text-sm font-medium">Project Management</span>
+                        <span class="skill-tag bg-green-100 text-green-800 px-3 py-1 rounded-full text-sm font-medium">Business Development</span>
+                        <span class="skill-tag bg-green-100 text-green-800 px-3 py-1 rounded-full text-sm font-medium">Strategic Planning</span>
+                        <span class="skill-tag bg-green-100 text-green-800 px-3 py-1 rounded-full text-sm font-medium">Marketing Campaigns</span>
+                    </div>
+                </div>
+                
+                <div>
+                    <h3 class="font-semibold text-gray-800 mb-3 text-lg">
+                        <i class="fas fa-tools mr-2 text-orange-500"></i>Tools & Platforms
+                    </h3>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="skill-tag bg-orange-100 text-orange-800 px-3 py-1 rounded-full text-sm font-medium">WordPress</span>
+                        <span class="skill-tag bg-orange-100 text-orange-800 px-3 py-1 rounded-full text-sm font-medium">GitHub</span>
+                        <span class="skill-tag bg-orange-100 text-orange-800 px-3 py-1 rounded-full text-sm font-medium">Google Workspace</span>
+                        <span class="skill-tag bg-orange-100 text-orange-800 px-3 py-1 rounded-full text-sm font-medium">CRM Tools</span>
+                    </div>
+                </div>
+                
+                <div>
+                    <h3 class="font-semibold text-gray-800 mb-3 text-lg">
+                        <i class="fas fa-language mr-2 text-purple-500"></i>Languages & Soft Skills
+                    </h3>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="skill-tag bg-purple-100 text-purple-800 px-3 py-1 rounded-full text-sm font-medium">Arabic (Native)</span>
+                        <span class="skill-tag bg-purple-100 text-purple-800 px-3 py-1 rounded-full text-sm font-medium">English (Fluent)</span>
+                        <span class="skill-tag bg-purple-100 text-purple-800 px-3 py-1 rounded-full text-sm font-medium">Problem-Solving</span>
+                        <span class="skill-tag bg-purple-100 text-purple-800 px-3 py-1 rounded-full text-sm font-medium">Leadership</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Professional Experience -->
+        <div class="section-card bg-white rounded-xl shadow-lg p-8 mb-8">
+            <h2 class="text-2xl font-bold text-gray-800 mb-6 border-b-2 border-purple-500 pb-2">
+                <i class="fas fa-briefcase mr-2 text-purple-500"></i>Professional Experience
+            </h2>
+            
+            <div class="space-y-8">
+                <!-- Job 1 -->
+                <div class="border-l-4 border-purple-500 pl-6">
+                    <div class="flex flex-wrap justify-between items-start mb-2">
+                        <h3 class="text-xl font-bold text-gray-800">Co-Founder & Business Operations Lead</h3>
+                        <span class="bg-purple-100 text-purple-800 px-3 py-1 rounded-full text-sm font-medium">Jul 2022 – Present</span>
+                    </div>
+                    <p class="text-purple-600 font-semibold mb-3">Maqam Travel and Tours – Kuala Lumpur</p>
+                    <ul class="text-gray-700 space-y-2">
+                        <li class="flex items-start gap-2">
+                            <i class="fas fa-check-circle text-green-500 mt-1"></i>
+                            <span>Founded and managed a travel startup, serving over 200 clients in the first year</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <i class="fas fa-check-circle text-green-500 mt-1"></i>
+                            <span>Launched digital marketing campaigns, increasing online visibility by 70%</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <i class="fas fa-check-circle text-green-500 mt-1"></i>
+                            <span>Oversaw customer service operations, resulting in 90%+ customer satisfaction</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <i class="fas fa-check-circle text-green-500 mt-1"></i>
+                            <span>Designed and implemented service automation processes, cutting manual workload by 40%</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <i class="fas fa-check-circle text-green-500 mt-1"></i>
+                            <span>Collaborated with vendors, managed bookings, and handled client relations end-to-end</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Job 2 -->
+                <div class="border-l-4 border-blue-500 pl-6">
+                    <div class="flex flex-wrap justify-between items-start mb-2">
+                        <h3 class="text-xl font-bold text-gray-800">Web Development Intern</h3>
+                        <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm font-medium">May 2021 – Aug 2021</span>
+                    </div>
+                    <p class="text-blue-600 font-semibold mb-3">LINEX – Kuala Lumpur</p>
+                    <ul class="text-gray-700 space-y-2">
+                        <li class="flex items-start gap-2">
+                            <i class="fas fa-check-circle text-green-500 mt-1"></i>
+                            <span>Built and maintained responsive websites using HTML, CSS, JavaScript</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <i class="fas fa-check-circle text-green-500 mt-1"></i>
+                            <span>Assisted in frontend development for e-commerce projects</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <i class="fas fa-check-circle text-green-500 mt-1"></i>
+                            <span>Collaborated with design and tech teams to improve UX and site performance</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <i class="fas fa-check-circle text-green-500 mt-1"></i>
+                            <span>Supported updates, bug fixes, and content integration</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Education -->
+        <div class="section-card bg-white rounded-xl shadow-lg p-8 mb-8">
+            <h2 class="text-2xl font-bold text-gray-800 mb-6 border-b-2 border-purple-500 pb-2">
+                <i class="fas fa-graduation-cap mr-2 text-purple-500"></i>Education
+            </h2>
+            
+            <div class="space-y-6">
+                <div class="border-l-4 border-yellow-500 pl-6">
+                    <h3 class="text-xl font-bold text-gray-800">Master of Business Administration (MBA)</h3>
+                    <p class="text-yellow-600 font-semibold">City University, Petaling Jaya, Malaysia</p>
+                    <div class="flex flex-wrap gap-4 mt-2 text-gray-600">
+                        <span><i class="fas fa-calendar mr-1"></i>Graduation: May 2024</span>
+                        <span><i class="fas fa-star mr-1"></i>GPA: 3.38</span>
+                    </div>
+                </div>
+
+                <div class="border-l-4 border-green-500 pl-6">
+                    <h3 class="text-xl font-bold text-gray-800">Bachelor of Information Technology (Hons)</h3>
+                    <p class="text-green-600 font-semibold">SEGi University, Kota Damansara, Malaysia</p>
+                    <div class="flex flex-wrap gap-4 mt-2 text-gray-600">
+                        <span><i class="fas fa-calendar mr-1"></i>Graduation: Jul 2022</span>
+                        <span><i class="fas fa-star mr-1"></i>GPA: 3.01</span>
+                    </div>
+                    <p class="text-gray-700 mt-2">
+                        <strong>Key Modules:</strong> Database Management, Computer Networking, Cybersecurity, System Analysis
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Projects & Certifications -->
+        <div class="grid md:grid-cols-2 gap-8">
+            <!-- Projects -->
+            <div class="section-card bg-white rounded-xl shadow-lg p-8">
+                <h2 class="text-2xl font-bold text-gray-800 mb-6 border-b-2 border-purple-500 pb-2">
+                    <i class="fas fa-project-diagram mr-2 text-purple-500"></i>Projects
+                </h2>
+                
+                <div class="space-y-4">
+                    <div class="p-4 bg-gray-50 rounded-lg">
+                        <h3 class="font-bold text-gray-800 mb-2">Portfolio Website</h3>
+                        <p class="text-gray-700 text-sm">Designed and hosted a personal site showcasing projects and skills using WordPress and GitHub</p>
+                    </div>
+                    
+                    <div class="p-4 bg-gray-50 rounded-lg">
+                        <h3 class="font-bold text-gray-800 mb-2">Simple Booking System</h3>
+                        <p class="text-gray-700 text-sm">Developed a basic travel booking prototype using HTML, CSS, and JavaScript (project mockup for Maqam Tours)</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Certifications -->
+            <div class="section-card bg-white rounded-xl shadow-lg p-8">
+                <h2 class="text-2xl font-bold text-gray-800 mb-6 border-b-2 border-purple-500 pb-2">
+                    <i class="fas fa-certificate mr-2 text-purple-500"></i>Certifications
+                </h2>
+                
+                <div class="p-4 bg-gray-50 rounded-lg">
+                    <h3 class="font-bold text-gray-800 mb-2">Cybersecurity Foundation</h3>
+                    <p class="text-gray-700 text-sm">Palo Alto Networks Cybersecurity Academy</p>
+                    <span class="inline-block mt-2 bg-blue-100 text-blue-800 px-2 py-1 rounded text-xs">2020</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-6 mt-12 no-print">
+        <div class="max-w-4xl mx-auto px-6 text-center">
+            <p class="text-gray-300">Ready to bring technical expertise and business acumen to your team</p>
+            <div class="flex justify-center gap-6 mt-4">
+                <span class="flex items-center gap-2">
+                    <i class="fas fa-envelope"></i>
+                    <span>rayan.stud@gmail.com</span>
+                </span>
+                <span class="flex items-center gap-2">
+                    <i class="fas fa-phone"></i>
+                    <span>+60 11-5645 9637</span>
+                </span>
+            </div>
+        </div>
+    </footer>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9790fca145774a14',t:'MTc1Njg1NzgzNi4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
